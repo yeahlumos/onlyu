@@ -1,0 +1,12 @@
+{
+  "whitelist": [
+    {"name": "请替换为联系人完整备注名", "mode": "exact", "enabled": true},
+    {"name": "请替换为群聊关键词", "mode": "contains", "enabled": false}
+  ],
+  "poll_seconds": 1.5,
+  "popup_seconds": 4,
+  "sound": false,
+  "mode": "paused",
+  "session_list_names": ["会话", "会话列表", "Sessions"],
+  "unread_regex": "(?:\\[)?(?P<count>\\d+)\\+?(?:\\])?\\s*条(?:新|未读)?消息"
+}
