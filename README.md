@@ -1,6 +1,7 @@
 # OnlyU
 
 Windows 本地消息白名单提醒器。常驻系统托盘，只为指定的微信联系人或群聊显示居中置顶提醒，点击确认后关闭。界面采用深蓝磨砂风格，带轻量动画，支持拖动、提示音、名单通知/静默切换和开机自启。
+唉喂不要拿它做微信特别关心使好不好0 ~ 0
 
 [下载 Windows 版本](https://github.com/yeahlumos/onlyu/releases/latest) · [反馈问题](https://github.com/yeahlumos/onlyu/issues)
 
